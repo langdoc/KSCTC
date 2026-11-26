@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ANNOTATION_DOCUMENT AUTHOR="" DATE="2024-12-03T17:25:44+02:00"
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2026-11-25T13:10:05+02:00"
     FORMAT="3.0" VERSION="3.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
@@ -1007,7 +1007,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a11211" ANNOTATION_REF="a9861">
-                <ANNOTATION_VALUE>Ныдтҍ, bu∂и то̄нн пуадах īǯant lḁjx voltra, и тамьпэ muštjax, штэ то̄нэ вӣлльй юррт то̄нэ вуэсста мэ̄йт-ни;</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>Ныдтҍ, bu∂и то̄нн пуадах ӣджянт lḁjx voltra, и тамьпэ muštjax, штэ то̄нэ вӣлльй юррт то̄нэ вуэсста мэ̄йт-ни;</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1017,7 +1017,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a11213" ANNOTATION_REF="a9863">
-                <ANNOTATION_VALUE>Mi̊rdo∂ pākjijnant vaktamp, konn то̄нн со̄нэнҍ ля̄х vārest veal, штэ то̄нэнҍ pākkej эйй antče то̄нэ sudja, а sudj эйй antče то̄нэ slušja, и то̄нэ ieᵢtt i̊štxehčiš turma.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>Mi̊rdo∂ pākjijnant vaktamp, konn то̄нн со̄нэнҍ ля̄х ва̄рэсьт вя̄л, штэ то̄нэнҍ pākkej эйй antče то̄нэ sudja, а sudj эйй antče то̄нэ slušja, и то̄нэ ieᵢtt i̊štxehčiš turma.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1092,7 +1092,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a11228" ANNOTATION_REF="a9878">
-                <ANNOTATION_VALUE>И ке̄ tātast toni̊jn sūttotte∂, и vāᵢlte∂ tonst pājt, aᵢnt soᵢnne и olgeᵢlt ḁsᶌij∂ant.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>И ке̄ та̄таст toni̊jn sūttotte∂, и vāᵢlte∂ tonst pājt, aᵢnt соннӭ и olgeᵢlt ḁsᶌij∂ant.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -1132,7 +1132,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a11236" ANNOTATION_REF="a9886">
-                <ANNOTATION_VALUE>И ныдтҍ тыйй kuotjékke∂ tivtsa, koxt ?? алльм-aᵢčč лӣ tivtas.</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>И ныдтҍ тыйй kuotjékke∂ tivtsa, ко̄ххт ?? алльм-aᵢčč лӣ tivtas.</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
     </TIER>
